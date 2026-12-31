@@ -1,6 +1,6 @@
 # Aksho Comfy for Mac
 
-One-click local image generation for [AKSHOAI's Atelier](https://akshoai.com/atelier) on Apple Silicon Macs. This is the Mac port of [Aksho Comfy](https://github.com/aksho-technologies/aksho-comfy), originally written by **bdotnet**: the same ComfyUI release, the same checkpoints and the same Atelier add-ons, with Apple's Metal build of PyTorch in place of the Windows CUDA build.
+One-click local image generation for [AKSHOAI's Atelier](https://akshoai.com/atelier) on Apple Silicon Macs. This is the Mac port of [Aksho Comfy](https://github.com/tezcari/aksho-comfy), originally written by **bdotnet**: the same ComfyUI release, the same checkpoints and the same Atelier add-ons, with Apple's Metal build of PyTorch in place of the Windows CUDA build.
 
 ## Requirements
 
